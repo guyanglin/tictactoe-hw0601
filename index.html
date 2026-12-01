@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1142961 HW06 - 井字棋 Tic-Tac-Toe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-grid"></div>
+<canvas id="fx"></canvas>
+<main>
+  <header>
+    <p class="tag">1142961 · HW06</p>
+    <h1>NEO <span>TIC-TAC-TOE</span></h1>
+    <p class="sub">井字棋 · 量子對弈終端</p>
+  </header>
+
+  <div class="modes" role="tablist">
+    <button class="mode active" data-mode="ai">⚡ 玩家 vs 電腦</button>
+    <button class="mode" data-mode="pvp">⚔ 雙人對戰</button>
+  </div>
+
+  <section class="scores">
+    <div class="sc x"><b>X</b><span id="nameX">玩家</span><em id="sX">0</em></div>
+    <div class="sc d"><b>=</b><span>平手</span><em id="sD">0</em></div>
+    <div class="sc o"><b>O</b><span id="nameO">電腦</span><em id="sO">0</em></div>
+  </section>
+
+  <div id="status" class="status">輪到你了 · X</div>
+
+  <div class="board-wrap">
+    <div id="tilt" class="tilt">
+      <div class="slab"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div id="board" class="board"></div>
+      <svg id="beam" viewBox="0 0 300 300" preserveAspectRatio="none">
+        <line id="beamLine" x1="0" y1="0" x2="0" y2="0"/>
+      </svg>
+    </div>
+    <div id="banner" class="banner"></div>
+  </div>
+
+  <div class="actions">
+    <button id="again">↻ 再來一局</button>
+    <button id="reset">重設比分</button>
+    <button id="music" aria-pressed="true">🎵 音樂：開</button>
+    <button id="sound" aria-pressed="true">🔊 音效：開</button>
+  </div>
+  <p class="foot">電腦後手・Minimax 演算法・保證不敗　|　鍵盤：1–9 落子、R 再來一局、M 音樂　|　移動滑鼠可轉動 3D 棋盤</p>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
